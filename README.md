@@ -28,13 +28,17 @@ The project covers the main stages of mechanical product development:
 - Fem analysis: see the [`fem/`](fem/) folder.
 - 2D Drawings: see the [`drawings/`](drawings/) folder.
 
+### Kinematics
+- Kinematic simulation: see (kinematics/cinematica_motore.mp4)
+
 ---
 
 ## Repository Structure
 
 - `renders/` – 3D renders
 - `drawings/` – Exported 2D technical drawings (PDF/PNG)
-- `fem/` – Structural analysis screenshots
+- `fem/` – Structural analysis screenshots and videos
+- `kinematics/' - Kinematic simulation of the assembly
 
 ---
 
