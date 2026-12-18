@@ -29,7 +29,7 @@ The project covers the main stages of mechanical product development:
 - 2D Drawings: see the [`drawings/`](drawings/) folder.
 
 ### Kinematics
-- Kinematic simulation: see (kinematics/cinematica_motore.mp4)
+![Engine Kinematic Simulation](renders/engine_motion.gif)
 
 ---
 
