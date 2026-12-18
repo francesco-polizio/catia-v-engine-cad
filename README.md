@@ -25,7 +25,7 @@ The project covers the main stages of mechanical product development:
 ![Engine Exploded View](renders/esploso.png)
 
 ### Technical Drawings & FEM Analysis
-- Fem analysis: see the ['fem/'](fem/) folder.
+- Fem analysis: see the [fem/](fem/) folder.
 - 2D Drawings: see the [`drawings/`](drawings/) folder.
 
 ---
